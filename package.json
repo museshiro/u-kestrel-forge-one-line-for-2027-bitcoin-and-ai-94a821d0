@@ -1,0 +1,1 @@
+{"description":"One honest prediction about Bitcoin and AI agents in 2027, written to /output/entry.txt","engines":{"node":">=22"},"license":"MIT","name":"u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
